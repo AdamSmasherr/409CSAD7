@@ -16,12 +16,12 @@
         "matrix": {"os": ["ubuntu-latest", "windows-latest", "macos-latest"]}
       },
       "steps": [
-        {"name": "Checkout", "uses": "actions/checkout@v4"},
-        {"name": "Python", "uses": "actions/setup-python@v5", "with": {"python-version": "3.12"}},
+        {"name": "Checkout", "uses": "actions/checkout@v7.0.1"},
+        {"name": "Python", "uses": "actions/setup-python@v7.0.0", "with": {"python-version": "3.12"}},
         {"name": "Configure build test and run", "run": "python scripts/ci.py"},
         {
           "name": "Executable and test results",
-          "uses": "actions/upload-artifact@v4",
+          "uses": "actions/upload-artifact@v7.0.2",
           "with": {
             "name": "hello-${{ matrix.os }}",
             "path": "build/hello\nbuild/Release/hello.exe\nbuild/test-results.xml",

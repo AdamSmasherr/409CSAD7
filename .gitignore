@@ -1,0 +1,13 @@
+/build/
+/validation/
+/tmp/
+/output/
+/recordings/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+.vs/
+.vscode/

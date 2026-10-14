@@ -33,7 +33,7 @@ def git_init():
     git_dir = ROOT / ".git"
     if not git_dir.exists():
         run("git", "init", "-b", "develop")
-    top = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], cwd=ROOT, text=True).strip()
+    top = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], cwd=ROOT, encoding="utf-8").strip()
     if Path(top).resolve() != ROOT:
         raise RuntimeError("Run in a dedicated repository, not a nested directory")
     path = safe_path(".gitignore")
@@ -51,6 +51,7 @@ def generate(command):
         raise RuntimeError(f"Missing skill assets: {assets}")
     planned = []
     for source in files:
+        safe_path(source.relative_to(ROOT))
         relative = source.relative_to(assets)
         target = safe_path(relative)
         if target.exists():
@@ -94,7 +95,7 @@ def check():
     for action in ["actions/checkout@", "actions/setup-python@", "actions/upload-artifact@"]:
         if not any(s.get("uses", "").startswith(action) for s in steps):
             raise RuntimeError(f"Missing action: {action}")
-    tracked = subprocess.check_output(["git", "ls-files"], cwd=ROOT, text=True).splitlines()
+    tracked = subprocess.check_output(["git", "ls-files"], cwd=ROOT, encoding="utf-8").splitlines()
     forbidden = [p for p in tracked if p.startswith(("build/", "validation/", "recordings/"))
                  or Path(p).name.startswith(".env") or Path(p).suffix in {".pem", ".key"}]
     if forbidden:

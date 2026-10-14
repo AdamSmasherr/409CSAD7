@@ -48,6 +48,19 @@ hello-windows-latest, hello-macos-latest. Артефакти містять ви
 hello і test-results.xml. Сирі результати завантажено локально у validation/;
 цей каталог не відстежується Git.
 
+Остаточний CI після оновлення Actions:
+https://github.com/AdamSmasherr/409CSAD7/actions/runs/38627417827
+Усі три jobs успішні, загальна тривалість 47 с, створено три artifacts.
+JUnit BasicAddition / HelloWorldOutput: Linux 0.00183151 / 0.00424143 с;
+Windows 0.0168929 / 0.0332156 с; macOS 0.00247046 / 0.00882758 с.
+
+Pull request lab1/finish, feature/lab1-hello-world → develop:
+https://github.com/AdamSmasherr/409CSAD7/pull/1
+CI події pull_request також успішний на трьох ОС:
+https://github.com/AdamSmasherr/409CSAD7/actions/runs/38627550630
+Гілка feature містить повний перевірений результат; develop зберігає лише
+агента, skills, commands та ресурси для відтворення.
+
 ## Сценарій відеодемонстрації
 
 1. Показати профіль AdamSmasherr, активний Copilot Student і відповідь у VS Code.

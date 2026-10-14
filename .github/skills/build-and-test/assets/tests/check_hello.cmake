@@ -1,0 +1,8 @@
+execute_process(COMMAND "${HELLO}" RESULT_VARIABLE status OUTPUT_VARIABLE output)
+if(NOT status EQUAL 0)
+    message(FATAL_ERROR "hello exited with ${status}")
+endif()
+string(REPLACE "\r\n" "\n" output "${output}")
+if(NOT output STREQUAL "Hello World!\n")
+    message(FATAL_ERROR "Unexpected stdout: [${output}]")
+endif()

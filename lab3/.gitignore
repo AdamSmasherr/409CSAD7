@@ -1,0 +1,5 @@
+build/
+results/*.vcd
+results/*.asc
+results/*_netlist.v
+results/*_routed.json

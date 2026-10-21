@@ -1,0 +1,11 @@
+../tb/tb_uart.vhd:122:5:@916666674fs:(report note): TEST reset/idle PASS
+../tb/tb_uart.vhd:128:5:@22336958512029fs:(report note): TEST exhaustive Tx decoder + Rx loopback: 256/256 PASS
+../tb/tb_uart.vhd:129:5:@22336958512029fs:(report note): TEST busy request ignored and input data latched PASS
+../tb/tb_uart.vhd:136:5:@22528142180225fs:(report note): TEST independent asynchronous Rx, adjacent frames PASS
+../tb/tb_uart.vhd:144:5:@22711192181679fs:(report note): TEST external bit periods -2% and +2% PASS
+../tb/tb_uart.vhd:151:5:@22730692181835fs:(report note): TEST false start rejected PASS
+../tb/tb_uart.vhd:159:5:@23025858850863fs:(report note): TEST bad stop, held-low break, recovery PASS
+../tb/tb_uart.vhd:179:5:@23348291853453fs:(report note): TEST reset during simultaneous Tx/Rx and restart PASS
+../tb/tb_uart.vhd:180:5:@23348291853453fs:(report note): SUMMARY received=263 completed=257 expected_errors=1
+../tb/tb_uart.vhd:183:5:@23348291853453fs:(report note): ALL TESTS PASSED
+simulation stopped @23348291853453fs

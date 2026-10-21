@@ -1,0 +1,6 @@
+../rtl/uart_rx.vhd:20:13:warning: unhandled attribute "async_reg" [-Wunhandled-attribute]
+  attribute ASYNC_REG of rx_meta, rx_sync : signal is "TRUE";
+            ^
+../rtl/uart_rx.vhd:20:13:warning: unhandled attribute "async_reg" [-Wunhandled-attribute]
+  attribute ASYNC_REG of rx_meta, rx_sync : signal is "TRUE";
+            ^

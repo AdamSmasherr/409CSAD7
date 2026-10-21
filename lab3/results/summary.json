@@ -1,0 +1,56 @@
+{
+  "variant": 7,
+  "author": "Ільєв І. Р.",
+  "group": "КІ 409",
+  "clock_hz": 12000000,
+  "baud_requested": 115200,
+  "clks_per_bit": 104,
+  "baud_actual": 115384.61538461539,
+  "baud_error_percent": 0.1602564102564097,
+  "simulation_passed": true,
+  "loopback_values": 256,
+  "received": 263,
+  "tx_completed": 257,
+  "expected_errors": 1,
+  "target": "iCE40 HX8K CT256",
+  "seed": 7,
+  "fmax": {
+    "clk$SB_IO_IN_$glb_clk": {
+      "achieved": 155.8603515625,
+      "constraint": 12
+    }
+  },
+  "utilization": {
+    "ICESTORM_LC": {
+      "available": 7680,
+      "used": 130
+    },
+    "ICESTORM_PLL": {
+      "available": 2,
+      "used": 0
+    },
+    "ICESTORM_RAM": {
+      "available": 32,
+      "used": 0
+    },
+    "SB_GB": {
+      "available": 8,
+      "used": 2
+    },
+    "SB_IO": {
+      "available": 206,
+      "used": 26
+    },
+    "SB_WARMBOOT": {
+      "available": 1,
+      "used": 0
+    }
+  },
+  "synth_cells": {
+    "$scopeinfo": 2,
+    "SB_CARRY": 12,
+    "SB_DFFESR": 42,
+    "SB_DFFSR": 12,
+    "SB_LUT4": 97
+  }
+}

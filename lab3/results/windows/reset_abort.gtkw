@@ -1,0 +1,22 @@
+[size] 1500 800
+[pos] -1 -1
+[timestart] 0
+*-25.000000 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+@28
+tb_uart.clk
+@28
+tb_uart.reset
+@28
+tb_uart.txd
+@28
+tb_uart.tx_busy
+@28
+tb_uart.tx_done
+@28
+tb_uart.rxd
+@28
+tb_uart.rx_busy
+@28
+tb_uart.rx_valid
+@28
+tb_uart.rx_error

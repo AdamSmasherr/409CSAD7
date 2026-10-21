@@ -1,0 +1,55 @@
+{
+  "loopback_a5": {
+    "source_start_us": 14395.291781845,
+    "source_end_us": 14487.291781845,
+    "signals": [
+      "clk",
+      "tx_start",
+      "txd",
+      "tx_busy",
+      "tx_done",
+      "rx_data[7:0]",
+      "rx_valid",
+      "rx_error"
+    ]
+  },
+  "independent_rx": {
+    "source_start_us": 22352.308845501,
+    "source_end_us": 22534.308845501,
+    "signals": [
+      "clk",
+      "rxd",
+      "rx_busy",
+      "rx_data[7:0]",
+      "rx_valid",
+      "rx_error"
+    ]
+  },
+  "framing_recovery": {
+    "source_start_us": 22723.208515839,
+    "source_end_us": 23033.208515839,
+    "signals": [
+      "clk",
+      "rxd",
+      "rx_busy",
+      "rx_data[7:0]",
+      "rx_valid",
+      "rx_error"
+    ]
+  },
+  "reset_abort": {
+    "source_start_us": 23022.08351775,
+    "source_end_us": 23092.08351775,
+    "signals": [
+      "clk",
+      "reset",
+      "txd",
+      "tx_busy",
+      "tx_done",
+      "rxd",
+      "rx_busy",
+      "rx_valid",
+      "rx_error"
+    ]
+  }
+}

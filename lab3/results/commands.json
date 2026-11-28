@@ -1,0 +1,104 @@
+[
+  {
+    "command": [
+      "ghdl",
+      "--version"
+    ],
+    "exit_code": 0,
+    "log": "ghdl_version.txt"
+  },
+  {
+    "command": [
+      "ghdl",
+      "-a",
+      "--std=08",
+      "../rtl/uart_tx.vhd",
+      "../rtl/uart_rx.vhd",
+      "../rtl/uart_top.vhd",
+      "../tb/tb_uart.vhd"
+    ],
+    "exit_code": 0,
+    "log": "analyze.log"
+  },
+  {
+    "command": [
+      "ghdl",
+      "-e",
+      "--std=08",
+      "tb_uart"
+    ],
+    "exit_code": 0,
+    "log": "elaborate.log"
+  },
+  {
+    "command": [
+      "ghdl",
+      "-r",
+      "--std=08",
+      "tb_uart",
+      "--assert-level=error",
+      "--vcd=../results/uart.vcd"
+    ],
+    "exit_code": 0,
+    "log": "simulation.log"
+  },
+  {
+    "command": [
+      "yosys",
+      "-V"
+    ],
+    "exit_code": 0,
+    "log": "yosys_version.txt"
+  },
+  {
+    "command": [
+      "nextpnr-ice40",
+      "--version"
+    ],
+    "exit_code": 0,
+    "log": "nextpnr_version.txt"
+  },
+  {
+    "command": [
+      "ghdl",
+      "--synth",
+      "--std=08",
+      "--out=verilog",
+      "uart_top"
+    ],
+    "exit_code": 0,
+    "log": "ghdl_synth.log"
+  },
+  {
+    "command": [
+      "yosys",
+      "-p",
+      "read_verilog ../results/uart_netlist.v; synth_ice40 -top uart_top -json ../results/uart_synth.json; check -assert; stat"
+    ],
+    "exit_code": 0,
+    "log": "yosys.log"
+  },
+  {
+    "command": [
+      "nextpnr-ice40",
+      "--hx8k",
+      "--package",
+      "ct256",
+      "--json",
+      "../results/uart_synth.json",
+      "--asc",
+      "../results/uart.asc",
+      "--write",
+      "../results/uart_routed.json",
+      "--report",
+      "../results/timing.json",
+      "--freq",
+      "12",
+      "--seed",
+      "7",
+      "--pcf-allow-unconstrained"
+    ],
+    "exit_code": 0,
+    "log": "nextpnr.log"
+  }
+]

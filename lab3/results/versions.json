@@ -1,0 +1,5 @@
+{
+  "ghdl": "GHDL 6.0.0 (6.0.0.r0.ge589c698c.dirty) [Dunoon edition]\r\n Compiled with GNAT Version: 15.2.0\r\n static elaboration, mcode JIT code generator\r\nWritten by Tristan Gingold.\r\n\r\nCopyright (C) 2003 - 2026 Tristan Gingold.\r\nGHDL is free software, covered by the GNU General Public License.  There is NO\r\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\r\n",
+  "yosys": "Yosys 0.70+186 (git sha1 3718f7f13, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)\r\n",
+  "nextpnr": "\"nextpnr-ice40\" -- Next Generation Place and Route (Version nextpnr-0.11.1-77-g6b438a1c)\r\n"
+}
